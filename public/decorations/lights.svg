@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="74" viewBox="0 0 38 74">
+  <title>Amber glass holiday bulb</title>
+  <defs>
+    <linearGradient id="socket" x2="1" y2="1">
+      <stop stop-color="#171b28"/>
+      <stop offset=".34" stop-color="#6e6a60"/>
+      <stop offset=".62" stop-color="#343b42"/>
+      <stop offset="1" stop-color="#151922"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="42%" cy="68%" r="64%">
+      <stop stop-color="#fff9e4"/>
+      <stop offset=".29" stop-color="#ffe8b5"/>
+      <stop offset=".74" stop-color="#e6a557"/>
+      <stop offset="1" stop-color="#83523a"/>
+    </radialGradient>
+  </defs>
+  <path d="M19 0v11" stroke="#34313b" stroke-width="2.6"/>
+  <path id="brass-collar" d="M11 10h16l2 16H9z" fill="url(#socket)" stroke="#272833" stroke-width="1"/>
+  <path d="M10 15h18m-18 5h18" stroke="#e4c4a8" opacity=".42"/>
+  <path id="glass-shell" d="M11 26h16c.4 10 8 18 7 29-.7 9-7.4 16-15 16S4.5 64 4 55c-.7-11 6.4-19 7-29Z" fill="url(#glass)" stroke="#f7c787" stroke-width="1"/>
+  <path id="filament" d="M13 39 15 57l4-12 4 12 2-18" stroke="#fff4ce" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 36c-3 7-5 14-3 20m14 9q6-3 7-10" stroke="#fff8e1" stroke-width="1.5" opacity=".71" fill="none" stroke-linecap="round"/>
+</svg>

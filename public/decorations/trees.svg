@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+  <title>Snow-dusted alpine fir</title>
+  <desc>Needle sprays, branch tiers, bark and snow are independently editable.</desc>
+  <defs>
+    <linearGradient id="bark">
+      <stop stop-color="#272927"/>
+      <stop offset=".45" stop-color="#5c5444"/>
+      <stop offset=".73" stop-color="#423b32"/>
+      <stop offset="1" stop-color="#211e20"/>
+    </linearGradient>
+    <linearGradient id="bough-fill" x1="0%" y1="95%" x2="75%" y2="0%">
+      <stop stop-color="#0c2624"/>
+      <stop offset=".65" stop-color="#193c36"/>
+      <stop offset="1" stop-color="#345a4e"/>
+    </linearGradient>
+    <linearGradient id="snow-cap" x2=".28" y2="1">
+      <stop stop-color="#dbe5de"/>
+      <stop offset=".35" stop-color="#acc0bd"/>
+      <stop offset="1" stop-color="#5f7777"/>
+    </linearGradient>
+    <g id="needle-spray-1">
+      <path d="M0 0 Q18 3 39 -2 Q18 7 0 2Z" fill="url(#bough-fill)"/>
+      <path d="M2.1 0.3l3.0 5.5 M4.1 0.7l4.3 -6.8 M6.4 1.0l5.7 7.4 M9.2 1.4l5.0 -7.5 M11.4 1.6l3.7 5.2 M14.7 1.9l3.2 -4.5 M16.6 2.0l3.0 4.8 M19.9 2.0l4.0 -3.8 M21.7 2.0l2.9 3.5 M24.9 1.8l5.8 -2.6 M27.0 1.6l3.6 1.6 M29.8 1.3l3.0 -2.4 M32.6 0.9l5.0 2.4 M34.4 0.6l3.8 -1.2" fill="none" stroke="#193833" stroke-width="0.95" stroke-linecap="round"/>
+      <path d="M2.0 0.3l4.9 -8.6 M4.3 0.7l3.7 4.3 M7.3 1.1l5.4 -4.4 M9.6 1.4l3.6 4.2 M12.3 1.7l4.7 -5.1 M14.7 1.9l4.9 3.8 M17.0 2.0l5.2 -4.1 M19.9 2.0l3.2 2.6 M22.3 1.9l4.3 -3.9 M23.9 1.8l4.4 3.9 M26.6 1.6l3.6 -2.5 M29.3 1.3l4.3 2.4 M31.5 1.1l5.0 -2.0 M34.8 0.6l3.6 1.0" fill="none" stroke="#30554b" stroke-width="0.80" stroke-linecap="round"/>
+      <path d="M2.3 0.4l4.1 6.5 M4.1 0.7l4.1 -4.0 M6.9 1.1l4.5 6.0 M10.1 1.5l4.4 -5.7 M11.9 1.7l5.3 6.1 M14.9 1.9l4.5 -3.5 M17.4 2.0l3.0 4.5 M19.4 2.0l5.0 -2.6 M22.4 1.9l4.1 2.3 M24.7 1.8l3.6 -2.1 M27.0 1.6l5.8 3.5 M29.2 1.4l5.8 -2.7 M31.9 1.0l3.2 2.1 M34.9 0.6l2.7 -1.5" fill="none" stroke="#426957" stroke-width="0.65" stroke-linecap="round"/>
+      <path d="M1.6 0.3l4.1 -8.7 M4.5 0.7l3.0 7.2 M7.4 1.1l4.2 -6.0 M9.6 1.4l5.6 4.3 M12.2 1.7l3.3 -5.1 M14.3 1.8l2.8 4.1 M16.7 2.0l4.1 -3.4 M20.0 2.0l5.4 2.2 M21.7 2.0l5.9 -3.1 M24.7 1.8l5.8 2.0 M26.9 1.6l4.3 -2.9 M29.8 1.3l4.4 2.8 M32.0 1.0l4.1 -1.2 M34.2 0.7l5.0 1.8" fill="none" stroke="#567a64" stroke-width="0.50" stroke-linecap="round"/>
+    </g>
+    <g id="needle-spray-2">
+      <path d="M0 0 Q18 3 39 -2 Q18 7 0 2Z" fill="url(#bough-fill)"/>
+      <path d="M2.3 0.4l4.8 9.0 M3.9 0.6l3.2 -8.6 M7.0 1.1l5.6 3.5 M10.1 1.5l4.0 -6.5 M11.7 1.6l3.5 6.4 M14.8 1.9l4.4 -5.6 M16.9 2.0l4.6 5.4 M19.8 2.0l4.4 -5.0 M22.5 1.9l2.6 2.3 M24.1 1.8l3.2 -2.1 M26.5 1.7l5.8 3.1 M29.1 1.4l3.9 -2.6 M32.0 1.0l3.1 1.5 M34.0 0.7l4.1 -0.9" fill="none" stroke="#122d2b" stroke-width="0.95" stroke-linecap="round"/>
+      <path d="M2.2 0.4l3.0 -4.9 M4.9 0.8l4.7 6.4 M6.7 1.0l5.4 -7.6 M9.6 1.4l3.5 5.8 M12.4 1.7l3.2 -3.5 M14.6 1.9l3.2 3.7 M16.8 2.0l3.4 -2.8 M19.3 2.0l3.7 3.4 M21.6 2.0l5.6 -2.2 M24.2 1.8l5.7 3.6 M27.4 1.6l2.7 -2.2 M29.0 1.4l4.2 1.4 M31.7 1.0l3.7 -2.0 M34.5 0.6l5.8 1.8" fill="none" stroke="#294d48" stroke-width="0.80" stroke-linecap="round"/>
+      <path d="M1.6 0.3l4.2 6.5 M4.1 0.7l3.9 -7.3 M6.6 1.0l3.3 5.5 M9.7 1.4l3.9 -4.9 M12.5 1.7l5.6 5.0 M15.0 1.9l5.6 -5.7 M17.1 2.0l5.3 2.8 M20.0 2.0l2.9 -5.0 M22.5 1.9l5.3 2.1 M25.0 1.8l5.7 -2.4 M27.6 1.5l5.1 2.0 M30.0 1.3l3.4 -1.9 M32.0 1.0l5.1 2.4 M34.6 0.6l5.1 -1.4" fill="none" stroke="#496e64" stroke-width="0.65" stroke-linecap="round"/>
+      <path d="M2.1 0.3l4.9 -4.2 M5.0 0.8l2.9 4.1 M6.7 1.0l2.9 -7.4 M9.7 1.4l5.8 3.7 M11.8 1.6l4.8 -6.1 M13.9 1.8l5.4 6.0 M17.1 2.0l4.6 -4.1 M19.9 2.0l5.6 3.2 M21.6 2.0l4.3 -4.1 M25.0 1.8l4.1 2.4 M26.9 1.6l5.4 -2.8 M29.6 1.3l3.9 2.5 M32.0 1.0l5.8 -2.4 M35.1 0.5l5.0 1.2" fill="none" stroke="#729181" stroke-width="0.50" stroke-linecap="round"/>
+    </g>
+    <g id="needle-spray-3">
+      <path d="M0 0 Q18 3 39 -2 Q18 7 0 2Z" fill="url(#bough-fill)"/>
+      <path d="M2.4 0.4l3.0 4.4 M4.8 0.8l3.5 -4.5 M6.5 1.0l4.5 6.8 M9.7 1.4l4.0 -7.0 M12.4 1.7l3.2 6.3 M14.4 1.9l3.8 -4.5 M17.1 2.0l4.3 5.1 M19.6 2.0l5.5 -3.2 M22.3 1.9l2.9 3.6 M24.9 1.8l3.2 -2.0 M27.4 1.6l4.6 3.3 M29.1 1.4l4.9 -3.2 M31.8 1.0l3.7 2.5 M34.3 0.6l2.9 -1.9" fill="none" stroke="#346053" stroke-width="0.95" stroke-linecap="round"/>
+      <path d="M1.9 0.3l5.2 -5.6 M4.1 0.7l4.7 5.5 M6.9 1.1l4.1 -6.9 M9.8 1.4l3.0 3.4 M12.0 1.7l5.1 -3.0 M14.4 1.8l4.3 3.5 M17.3 2.0l5.4 -3.2 M19.1 2.0l3.1 4.0 M22.1 1.9l3.9 -4.5 M24.1 1.8l3.8 4.0 M26.4 1.7l5.6 -3.6 M29.7 1.3l3.1 1.4 M31.9 1.0l3.8 -1.5 M34.3 0.6l3.0 1.1" fill="none" stroke="#537c6b" stroke-width="0.80" stroke-linecap="round"/>
+      <path d="M1.7 0.3l4.9 5.0 M5.0 0.8l2.7 -7.2 M7.6 1.2l5.9 6.3 M9.7 1.4l4.7 -5.4 M12.3 1.7l5.6 3.5 M14.4 1.9l3.1 -4.1 M17.3 2.0l5.9 3.4 M19.4 2.0l5.1 -3.4 M21.8 2.0l5.2 4.2 M23.9 1.8l3.0 -3.9 M26.9 1.6l4.8 3.6 M30.0 1.3l5.7 -2.7 M32.0 1.0l2.9 1.9 M34.7 0.6l4.3 -1.1" fill="none" stroke="#81a699" stroke-width="0.65" stroke-linecap="round"/>
+      <path d="M1.9 0.3l3.0 -8.0 M5.0 0.8l4.0 4.8 M7.0 1.1l4.5 -7.2 M9.1 1.4l4.8 5.8 M12.0 1.7l4.6 -5.7 M14.6 1.9l3.7 3.7 M16.5 2.0l4.2 -2.8 M19.6 2.0l5.5 2.8 M21.5 2.0l2.6 -4.2 M24.5 1.8l3.4 2.8 M27.1 1.6l4.8 -3.6 M30.0 1.3l3.6 2.5 M32.1 1.0l2.6 -1.7 M34.0 0.7l4.6 1.4" fill="none" stroke="#b8cec3" stroke-width="0.50" stroke-linecap="round"/>
+    </g>
+    <g id="branch-1">
+      <path d="M0 0 Q37 12 88 6l7-4 5 1 5-6 9-2-7 8-5 3-3 4-6-1-6 5-6 0-11 5-10-1-7 3-13-3-13 2-11-5-9-3Z" fill="url(#bough-fill)"/>
+      <path d="M1 3 Q62 22 111 -3" stroke="#47584a" stroke-width="1.8" fill="none"/>
+      <use href="#needle-spray-1" transform="translate(5.0 1.1) rotate(46.6) scale(1.07)"/>
+      <use href="#needle-spray-2" transform="translate(5.0 0.8) rotate(-39.2) scale(1.07)"/>
+      <use href="#needle-spray-2" transform="translate(12.2 2.6) rotate(47.2) scale(1.02)"/>
+      <use href="#needle-spray-3" transform="translate(12.2 1.8) rotate(-19.7) scale(1.02)"/>
+      <use href="#needle-spray-1" transform="translate(19.4 4.0) rotate(37.2) scale(0.97)"/>
+      <use href="#needle-spray-1" transform="translate(19.4 2.8) rotate(-18.5) scale(0.97)"/>
+      <use href="#needle-spray-2" transform="translate(26.6 5.3) rotate(47.8) scale(0.92)"/>
+      <use href="#needle-spray-2" transform="translate(26.6 3.7) rotate(-34.6) scale(0.92)"/>
+      <use href="#needle-spray-1" transform="translate(33.8 6.4) rotate(33.9) scale(0.87)"/>
+      <use href="#needle-spray-3" transform="translate(33.8 4.5) rotate(-53.4) scale(0.87)"/>
+      <use href="#needle-spray-2" transform="translate(41.0 7.2) rotate(33.1) scale(0.82)"/>
+      <use href="#needle-spray-1" transform="translate(41.0 5.0) rotate(-45.2) scale(0.82)"/>
+      <use href="#needle-spray-1" transform="translate(48.2 7.7) rotate(36.1) scale(0.78)"/>
+      <use href="#needle-spray-2" transform="translate(48.2 5.4) rotate(-36.1) scale(0.78)"/>
+      <use href="#needle-spray-2" transform="translate(55.4 8.0) rotate(37.6) scale(0.73)"/>
+      <use href="#needle-spray-3" transform="translate(55.4 5.6) rotate(-31.4) scale(0.73)"/>
+      <use href="#needle-spray-1" transform="translate(62.6 7.9) rotate(38.4) scale(0.68)"/>
+      <use href="#needle-spray-1" transform="translate(62.6 5.5) rotate(-32.3) scale(0.68)"/>
+      <use href="#needle-spray-2" transform="translate(69.8 7.6) rotate(21.2) scale(0.63)"/>
+      <use href="#needle-spray-2" transform="translate(69.8 5.3) rotate(-21.5) scale(0.63)"/>
+      <use href="#needle-spray-1" transform="translate(77.0 6.9) rotate(31.8) scale(0.58)"/>
+      <use href="#needle-spray-3" transform="translate(77.0 4.8) rotate(-31.1) scale(0.58)"/>
+      <use href="#needle-spray-2" transform="translate(84.2 6.0) rotate(50.0) scale(0.53)"/>
+      <use href="#needle-spray-1" transform="translate(84.2 4.2) rotate(-46.1) scale(0.53)"/>
+      <use href="#needle-spray-1" transform="translate(91.4 4.8) rotate(46.3) scale(0.49)"/>
+      <use href="#needle-spray-2" transform="translate(91.4 3.4) rotate(-43.0) scale(0.49)"/>
+      <path id="snow-ridge-1" d="M14 5q7-8 15-3l8 3 9-5 7 3 7-2 7 2 8-6 8 2 9-6 8 1 7-3-8 8-9 2-8 7-7-2-9 6-10-1-6 3-10-1-8 2-8-5z" fill="url(#snow-cap)" opacity=".71"/>
+      <path d="M51 7q23 4 49-10m-68 9 7.5 2" stroke="#e1efd9" opacity=".51" fill="none" stroke-width="1.35" stroke-linecap="round"/>
+    </g>
+    <g id="branch-2">
+      <path d="M0 0 Q37 12 88 6l7-4 5 1 5-6 9-2-7 8-5 3-3 4-6-1-6 5-6 0-11 5-10-1-7 3-13-3-13 2-11-5-9-3Z" fill="url(#bough-fill)"/>
+      <path d="M1 3 Q62 22 111 -3" stroke="#47584a" stroke-width="1.8" fill="none"/>
+      <use href="#needle-spray-2" transform="translate(5.0 1.1) rotate(36.5) scale(1.07)"/>
+      <use href="#needle-spray-2" transform="translate(5.0 0.8) rotate(-41.4) scale(1.07)"/>
+      <use href="#needle-spray-1" transform="translate(12.2 2.6) rotate(30.1) scale(1.02)"/>
+      <use href="#needle-spray-3" transform="translate(12.2 1.8) rotate(-48.0) scale(1.02)"/>
+      <use href="#needle-spray-2" transform="translate(19.4 4.0) rotate(47.3) scale(0.97)"/>
+      <use href="#needle-spray-1" transform="translate(19.4 2.8) rotate(-47.2) scale(0.97)"/>
+      <use href="#needle-spray-1" transform="translate(26.6 5.3) rotate(49.1) scale(0.92)"/>
+      <use href="#needle-spray-2" transform="translate(26.6 3.7) rotate(-29.4) scale(0.92)"/>
+      <use href="#needle-spray-2" transform="translate(33.8 6.4) rotate(34.1) scale(0.87)"/>
+      <use href="#needle-spray-3" transform="translate(33.8 4.5) rotate(-52.9) scale(0.87)"/>
+      <use href="#needle-spray-1" transform="translate(41.0 7.2) rotate(28.8) scale(0.82)"/>
+      <use href="#needle-spray-1" transform="translate(41.0 5.0) rotate(-48.2) scale(0.82)"/>
+      <use href="#needle-spray-2" transform="translate(48.2 7.7) rotate(39.6) scale(0.78)"/>
+      <use href="#needle-spray-2" transform="translate(48.2 5.4) rotate(-28.2) scale(0.78)"/>
+      <use href="#needle-spray-1" transform="translate(55.4 8.0) rotate(45.0) scale(0.73)"/>
+      <use href="#needle-spray-3" transform="translate(55.4 5.6) rotate(-46.1) scale(0.73)"/>
+      <use href="#needle-spray-2" transform="translate(62.6 7.9) rotate(51.2) scale(0.68)"/>
+      <use href="#needle-spray-1" transform="translate(62.6 5.5) rotate(-38.5) scale(0.68)"/>
+      <use href="#needle-spray-1" transform="translate(69.8 7.6) rotate(24.9) scale(0.63)"/>
+      <use href="#needle-spray-2" transform="translate(69.8 5.3) rotate(-37.4) scale(0.63)"/>
+      <use href="#needle-spray-2" transform="translate(77.0 6.9) rotate(21.6) scale(0.58)"/>
+      <use href="#needle-spray-3" transform="translate(77.0 4.8) rotate(-19.9) scale(0.58)"/>
+      <use href="#needle-spray-1" transform="translate(84.2 6.0) rotate(41.6) scale(0.53)"/>
+      <use href="#needle-spray-1" transform="translate(84.2 4.2) rotate(-46.4) scale(0.53)"/>
+      <use href="#needle-spray-2" transform="translate(91.4 4.8) rotate(52.0) scale(0.49)"/>
+      <use href="#needle-spray-2" transform="translate(91.4 3.4) rotate(-42.4) scale(0.49)"/>
+    </g>
+    <g id="branch-3">
+      <path d="M0 0 Q37 12 88 6l7-4 5 1 5-6 9-2-7 8-5 3-3 4-6-1-6 5-6 0-11 5-10-1-7 3-13-3-13 2-11-5-9-3Z" fill="url(#bough-fill)"/>
+      <path d="M1 3 Q62 22 111 -3" stroke="#47584a" stroke-width="1.8" fill="none"/>
+      <use href="#needle-spray-1" transform="translate(5.0 1.1) rotate(22.3) scale(1.07)"/>
+      <use href="#needle-spray-2" transform="translate(5.0 0.8) rotate(-45.4) scale(1.07)"/>
+      <use href="#needle-spray-2" transform="translate(12.2 2.6) rotate(29.4) scale(1.02)"/>
+      <use href="#needle-spray-3" transform="translate(12.2 1.8) rotate(-21.8) scale(1.02)"/>
+      <use href="#needle-spray-1" transform="translate(19.4 4.0) rotate(44.0) scale(0.97)"/>
+      <use href="#needle-spray-1" transform="translate(19.4 2.8) rotate(-20.6) scale(0.97)"/>
+      <use href="#needle-spray-2" transform="translate(26.6 5.3) rotate(28.6) scale(0.92)"/>
+      <use href="#needle-spray-2" transform="translate(26.6 3.7) rotate(-29.0) scale(0.92)"/>
+      <use href="#needle-spray-1" transform="translate(33.8 6.4) rotate(38.7) scale(0.87)"/>
+      <use href="#needle-spray-3" transform="translate(33.8 4.5) rotate(-42.4) scale(0.87)"/>
+      <use href="#needle-spray-2" transform="translate(41.0 7.2) rotate(41.2) scale(0.82)"/>
+      <use href="#needle-spray-1" transform="translate(41.0 5.0) rotate(-48.4) scale(0.82)"/>
+      <use href="#needle-spray-1" transform="translate(48.2 7.7) rotate(34.5) scale(0.78)"/>
+      <use href="#needle-spray-2" transform="translate(48.2 5.4) rotate(-37.2) scale(0.78)"/>
+      <use href="#needle-spray-2" transform="translate(55.4 8.0) rotate(39.4) scale(0.73)"/>
+      <use href="#needle-spray-3" transform="translate(55.4 5.6) rotate(-46.8) scale(0.73)"/>
+      <use href="#needle-spray-1" transform="translate(62.6 7.9) rotate(24.6) scale(0.68)"/>
+      <use href="#needle-spray-1" transform="translate(62.6 5.5) rotate(-19.7) scale(0.68)"/>
+      <use href="#needle-spray-2" transform="translate(69.8 7.6) rotate(48.3) scale(0.63)"/>
+      <use href="#needle-spray-2" transform="translate(69.8 5.3) rotate(-39.0) scale(0.63)"/>
+      <use href="#needle-spray-1" transform="translate(77.0 6.9) rotate(52.2) scale(0.58)"/>
+      <use href="#needle-spray-3" transform="translate(77.0 4.8) rotate(-28.5) scale(0.58)"/>
+      <use href="#needle-spray-2" transform="translate(84.2 6.0) rotate(47.0) scale(0.53)"/>
+      <use href="#needle-spray-1" transform="translate(84.2 4.2) rotate(-51.4) scale(0.53)"/>
+      <use href="#needle-spray-1" transform="translate(91.4 4.8) rotate(25.5) scale(0.49)"/>
+      <use href="#needle-spray-2" transform="translate(91.4 3.4) rotate(-25.7) scale(0.49)"/>
+      <path id="snow-ridge-3" d="M14 5q7-8 15-3l8 3 9-5 7 3 7-2 7 2 8-6 8 2 9-6 8 1 7-3-8 8-9 2-8 7-7-2-9 6-10-1-6 3-10-1-8 2-8-5z" fill="url(#snow-cap)" opacity=".71"/>
+      <path d="M51 7q23 4 49-10m-68 9 7.5 2" stroke="#e1efd9" opacity=".51" fill="none" stroke-width="1.35" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path id="trunk" d="M224 697Q231 511 237 326L241 39l5 287q3 203 10 371-15 12-32 0Z" fill="url(#bark)"/>
+  <g id="branch-tiers">
+    <g id="tier-20" transform="translate(239.2 644.0) scale(0.90 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(23.2) scale(1.51)"/>
+      <use href="#branch-1" transform="translate(0 -6.0) scale(1 1) rotate(7.2) scale(1.74)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(13.1) scale(1.57)"/>
+      <use href="#branch-3" transform="translate(0 -1.0) scale(-1 1) rotate(-2.9) scale(1.81)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(44.3) scale(1.18)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(50.3) scale(1.01)"/>
+    </g>
+    <g id="tier-19" transform="translate(236.0 619.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(9.5) scale(1.61)"/>
+      <use href="#branch-1" transform="translate(0 -3.9) scale(1 1) rotate(-6.5) scale(1.85)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(18.7) scale(1.60)"/>
+      <use href="#branch-3" transform="translate(0 -2.4) scale(-1 1) rotate(2.7) scale(1.84)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(42.4) scale(1.13)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(57.8) scale(0.97)"/>
+    </g>
+    <g id="tier-18" transform="translate(231.9 583.0) scale(1.03 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(15.0) scale(1.58)"/>
+      <use href="#branch-1" transform="translate(0 -4.4) scale(1 1) rotate(-1.0) scale(1.81)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(24.2) scale(1.54)"/>
+      <use href="#branch-1" transform="translate(0 -9.4) scale(-1 1) rotate(8.2) scale(1.77)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(62.8) scale(1.08)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(31.2) scale(0.92)"/>
+    </g>
+    <g id="tier-17" transform="translate(237.9 555.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(11.6) scale(1.37)"/>
+      <use href="#branch-3" transform="translate(0 -7.8) scale(1 1) rotate(-4.4) scale(1.58)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(14.5) scale(1.48)"/>
+      <use href="#branch-3" transform="translate(0 -8.0) scale(-1 1) rotate(-1.5) scale(1.70)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(61.9) scale(1.02)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(43.0) scale(0.88)"/>
+    </g>
+    <g id="tier-16" transform="translate(227.9 526.0) scale(0.99 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(16.0) scale(1.36)"/>
+      <use href="#branch-1" transform="translate(0 -1.6) scale(1 1) rotate(-0.0) scale(1.56)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(13.7) scale(1.40)"/>
+      <use href="#branch-3" transform="translate(0 -8.2) scale(-1 1) rotate(-2.3) scale(1.61)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(61.1) scale(0.97)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(56.2) scale(0.83)"/>
+    </g>
+    <g id="tier-15" transform="translate(246.0 499.0) scale(1.05 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(28.4) scale(1.19)"/>
+      <use href="#branch-1" transform="translate(0 -8.8) scale(1 1) rotate(12.4) scale(1.37)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(18.3) scale(1.18)"/>
+      <use href="#branch-1" transform="translate(0 -2.1) scale(-1 1) rotate(2.3) scale(1.36)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(49.9) scale(0.92)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(29.7) scale(0.79)"/>
+    </g>
+    <g id="tier-14" transform="translate(241.0 459.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(27.3) scale(1.23)"/>
+      <use href="#branch-3" transform="translate(0 -4.0) scale(1 1) rotate(11.3) scale(1.42)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(29.0) scale(1.21)"/>
+      <use href="#branch-3" transform="translate(0 -7.9) scale(-1 1) rotate(13.0) scale(1.40)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(64.1) scale(0.87)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(44.5) scale(0.74)"/>
+    </g>
+    <g id="tier-13" transform="translate(235.9 430.0) scale(0.88 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(16.6) scale(1.04)"/>
+      <use href="#branch-1" transform="translate(0 -4.6) scale(1 1) rotate(0.6) scale(1.20)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(20.5) scale(1.18)"/>
+      <use href="#branch-3" transform="translate(0 -2.5) scale(-1 1) rotate(4.5) scale(1.36)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(44.1) scale(0.81)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(33.5) scale(0.70)"/>
+    </g>
+    <g id="tier-12" transform="translate(242.7 395.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(19.8) scale(1.02)"/>
+      <use href="#branch-1" transform="translate(0 -3.4) scale(1 1) rotate(3.8) scale(1.18)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(15.3) scale(1.10)"/>
+      <use href="#branch-3" transform="translate(0 -9.4) scale(-1 1) rotate(-0.7) scale(1.27)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(67.7) scale(0.76)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(54.0) scale(0.65)"/>
+    </g>
+    <g id="tier-11" transform="translate(254.3 355.0) scale(0.98 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(29.9) scale(1.01)"/>
+      <use href="#branch-1" transform="translate(0 -2.3) scale(1 1) rotate(13.9) scale(1.16)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(21.1) scale(0.96)"/>
+      <use href="#branch-3" transform="translate(0 -8.3) scale(-1 1) rotate(5.1) scale(1.10)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(55.1) scale(0.71)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(42.3) scale(0.61)"/>
+    </g>
+    <g id="tier-10" transform="translate(243.7 331.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(18.4) scale(0.93)"/>
+      <use href="#branch-1" transform="translate(0 -1.2) scale(1 1) rotate(2.4) scale(1.07)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(17.3) scale(0.84)"/>
+      <use href="#branch-1" transform="translate(0 -1.8) scale(-1 1) rotate(1.3) scale(0.96)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(36.1) scale(0.65)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(48.7) scale(0.56)"/>
+    </g>
+    <g id="tier-09" transform="translate(244.0 299.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(20.4) scale(0.76)"/>
+      <use href="#branch-3" transform="translate(0 -9.3) scale(1 1) rotate(4.4) scale(0.87)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(18.5) scale(0.78)"/>
+      <use href="#branch-1" transform="translate(0 -2.0) scale(-1 1) rotate(2.5) scale(0.89)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(41.8) scale(0.60)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(31.2) scale(0.51)"/>
+    </g>
+    <g id="tier-08" transform="translate(234.0 269.0) scale(1.00 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(26.5) scale(0.74)"/>
+      <use href="#branch-1" transform="translate(0 -2.2) scale(1 1) rotate(10.5) scale(0.85)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(25.0) scale(0.79)"/>
+      <use href="#branch-3" transform="translate(0 -8.9) scale(-1 1) rotate(9.0) scale(0.91)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(67.6) scale(0.54)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(33.5) scale(0.47)"/>
+    </g>
+    <g id="tier-07" transform="translate(243.8 235.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(24.4) scale(0.70)"/>
+      <use href="#branch-3" transform="translate(0 -5.2) scale(1 1) rotate(8.4) scale(0.80)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(23.6) scale(0.64)"/>
+      <use href="#branch-3" transform="translate(0 -5.6) scale(-1 1) rotate(7.6) scale(0.73)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(52.9) scale(0.49)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(39.9) scale(0.42)"/>
+    </g>
+    <g id="tier-06" transform="translate(245.3 209.0) scale(0.84 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(21.4) scale(0.59)"/>
+      <use href="#branch-3" transform="translate(0 -5.5) scale(1 1) rotate(5.4) scale(0.68)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(34.2) scale(0.63)"/>
+      <use href="#branch-3" transform="translate(0 -1.2) scale(-1 1) rotate(18.2) scale(0.73)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(66.8) scale(0.43)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(55.7) scale(0.37)"/>
+    </g>
+    <g id="tier-05" transform="translate(235.7 173.0) scale(1.03 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(26.7) scale(0.53)"/>
+      <use href="#branch-1" transform="translate(0 -8.3) scale(1 1) rotate(10.7) scale(0.60)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(26.0) scale(0.53)"/>
+      <use href="#branch-1" transform="translate(0 -2.4) scale(-1 1) rotate(10.0) scale(0.61)"/>
+      <use href="#branch-3" transform="translate(-3 1) rotate(49.0) scale(0.37)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(39.7) scale(0.32)"/>
+    </g>
+    <g id="tier-04" transform="translate(242.0 139.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(38.3) scale(0.44)"/>
+      <use href="#branch-3" transform="translate(0 -5.0) scale(1 1) rotate(22.3) scale(0.50)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(35.4) scale(0.44)"/>
+      <use href="#branch-1" transform="translate(0 -9.7) scale(-1 1) rotate(19.4) scale(0.51)"/>
+      <use href="#branch-2" transform="translate(-3 1) rotate(58.7) scale(0.31)"/>
+      <use href="#branch-1" transform="scale(-1 1) rotate(64.1) scale(0.27)"/>
+    </g>
+    <g id="tier-03" transform="translate(247.0 102.0) scale(1.12 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(24.5) scale(0.34)"/>
+      <use href="#branch-1" transform="translate(0 -8.0) scale(1 1) rotate(8.5) scale(0.39)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(35.1) scale(0.34)"/>
+      <use href="#branch-3" transform="translate(0 -1.2) scale(-1 1) rotate(19.1) scale(0.40)"/>
+    </g>
+    <g id="tier-02" transform="translate(240.0 75.0)">
+      <use href="#branch-2" transform="scale(1 1) rotate(41.1) scale(0.27)"/>
+      <use href="#branch-3" transform="translate(0 -9.1) scale(1 1) rotate(25.1) scale(0.31)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(38.4) scale(0.24)"/>
+      <use href="#branch-1" transform="translate(0 -10.0) scale(-1 1) rotate(22.4) scale(0.27)"/>
+    </g>
+    <g id="tier-01" transform="translate(234.0 43.0) scale(0.71 1)">
+      <use href="#branch-2" transform="scale(1 1) rotate(40.5) scale(0.15)"/>
+      <use href="#branch-1" transform="translate(0 -9.5) scale(1 1) rotate(24.5) scale(0.17)"/>
+      <use href="#branch-2" transform="scale(-1 1) rotate(34.6) scale(0.15)"/>
+      <use href="#branch-3" transform="translate(0 -4.3) scale(-1 1) rotate(18.6) scale(0.17)"/>
+    </g>
+  </g>
+  <g id="leader">
+    <use href="#needle-spray-2" transform="translate(241 65) rotate(-90) scale(1.03)"/>
+    <use href="#needle-spray-3" transform="translate(242 50) rotate(-93) scale(.87)"/>
+    <use href="#needle-spray-1" transform="translate(242 54) rotate(-52) scale(.53)"/>
+  </g>
+</svg>

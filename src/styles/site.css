@@ -1,0 +1,377 @@
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrument-serif.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrument-serif-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --night: #101724;
+  --accent: #f5cd9f;
+  --display: 'Instrument Serif', Georgia, serif;
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --panel: 352px;
+  --sheet: min(50dvh, 506px);
+  color: #f8f5ef;
+  background: var(--night);
+  font:
+    100%/1.5 Inter,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+textarea,
+select {
+  color: inherit;
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  touch-action: manipulation;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.48;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 2px solid #ffdaad;
+  outline-offset: 4px;
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+img {
+  display: block;
+}
+.screen-reader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.card-app,
+.postcard {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+.postcard {
+  isolation: isolate;
+  background: #15243a;
+  outline: none;
+}
+.postcard[data-broom='true'] {
+  cursor:
+    url('/decorations/broom-cursor.png') 9 32,
+    crosshair;
+  user-select: none;
+}
+.brush-surface {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  touch-action: none;
+}
+.hero-photographs,
+.hero-photographs picture,
+.card-light,
+.frost-transition,
+.scene-dressing,
+.snowfall-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-photographs picture {
+  opacity: 0;
+  transition: opacity var(--fade-ms, 550ms) ease;
+}
+.hero-photographs picture.visible {
+  opacity: 1;
+}
+.hero-photographs[data-transition='Fade and drift'] picture {
+  transform: scale(1.045);
+  transition:
+    opacity var(--fade-ms) ease,
+    transform var(--fade-ms) ease-out;
+}
+.hero-photographs[data-transition='Fade and drift'] picture.visible {
+  transform: scale(1);
+}
+.hero-photographs[data-transition='Cut'] picture {
+  transition: none;
+}
+.hero-photographs img,
+.scene-dressing,
+.snowfall-canvas,
+.frost-transition {
+  width: 100%;
+  height: 100%;
+}
+.hero-photographs img {
+  object-fit: cover;
+}
+.frost-transition {
+  visibility: hidden;
+}
+.frost-transition.active {
+  visibility: visible;
+}
+.card-light {
+  background:
+    radial-gradient(ellipse at 50% 49%, #0c172172 0%, #0a16293a 37%, #111b3025 66%, #08152648 100%),
+    linear-gradient(0deg, #08101cb5 0%, #0814213c 32%, #0a172400 69%);
+}
+.greeting {
+  z-index: 3;
+  position: absolute;
+  left: 50%;
+  top: 49%;
+  width: min(90%, 1160px);
+  transform: translate(-50%, -48%);
+  text-align: center;
+  text-shadow:
+    0 2px 18px #07142782,
+    0 7px 32px #07142785;
+  pointer-events: none;
+}
+.recipient {
+  color: #f5d9b8;
+  font-size: clamp(0.73rem, 1.05vw, 0.94rem);
+  font-weight: 560;
+  letter-spacing: 0.12em;
+  overflow-wrap: anywhere;
+  margin-bottom: 12px;
+}
+.greeting h1 {
+  font: 400 clamp(5.25rem, 10.8vw, 11.5rem)/0.86 var(--display);
+  letter-spacing: -0.018em;
+  color: #fff7e9;
+  text-wrap: balance;
+}
+.greeting h1 em {
+  color: #fbe4c7;
+  font-weight: 400;
+}
+.greeting-message {
+  max-width: 32ch;
+  color: #f0f1f3;
+  margin: clamp(20px, 3vh, 32px) auto 0;
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  font-weight: 460;
+  line-height: 1.58;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.card-hud {
+  position: absolute;
+  left: 50%;
+  bottom: max(24px, calc(env(safe-area-inset-bottom) + 15px));
+  transform: translateX(-50%);
+  z-index: 5;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+}
+.card-tools {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  gap: 4px;
+  color: #fbebd5;
+  border: 1px solid #dbe8fc53;
+  border-radius: 28px;
+  box-shadow: 0 5px 26px #050c174d;
+  background: #111b29e4;
+  backdrop-filter: blur(12px);
+}
+.backdrop-controls {
+  display: flex;
+  align-items: center;
+  padding-inline: 5px;
+}
+.backdrop-controls button {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border-radius: 6px;
+}
+.backdrop-controls button span {
+  display: block;
+  width: 11px;
+  height: 2px;
+  border-radius: 4px;
+  background: #a8b8cb;
+}
+.backdrop-controls button[aria-pressed='true'] span {
+  background: #f6cd9e;
+  height: 3px;
+  width: 15px;
+}
+.backdrop-controls button:hover {
+  background: #2d3a4c;
+}
+.control-divider {
+  height: 21px;
+  width: 1px;
+  background: #dbe5fb3e;
+  margin-right: 1px;
+}
+.tool-button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+}
+.tool-button:hover,
+.tool-button[aria-expanded='true'] {
+  border-color: #ccdaec59;
+  background: #293749;
+}
+.tool-button[aria-pressed='true'] {
+  background: #f5cd9f;
+  color: #202639;
+}
+.broom-note {
+  background: #111a29e8;
+  border: 1px solid #dbe5f940;
+  color: #fae6ca;
+  border-radius: 6px;
+  padding: 4px 9px;
+  font-size: 0.81rem;
+  text-align: center;
+  white-space: nowrap;
+}
+.keyboard-brush {
+  position: absolute;
+  z-index: 4;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -50%);
+  background: url('/decorations/broom-cursor.png') center/contain no-repeat;
+  pointer-events: none;
+}
+@media (min-width: 761px) {
+  .card-app[data-studio-open='true'] .greeting {
+    left: calc((100% - var(--panel) - 25px) / 2);
+    width: min(1050px, calc(100% - var(--panel) - 65px));
+  }
+  .card-app[data-studio-open='true'] .greeting h1 {
+    font-size: clamp(3.65rem, calc((100vw - var(--panel)) * 0.106), 10rem);
+  }
+}
+@media (max-width: 760px) {
+  .greeting {
+    top: 48%;
+    width: min(88%, 630px);
+  }
+  .greeting h1 {
+    font-size: clamp(4.9rem, 15.9vw, 7.7rem);
+    line-height: 0.81;
+  }
+  .greeting h1 em {
+    display: block;
+    margin-top: 0.075em;
+  }
+  .greeting-message {
+    font-size: clamp(0.94rem, 2.6vw, 1.1rem);
+    margin-top: 23px;
+  }
+  .card-app[data-studio-open='true'] .card-hud {
+    bottom: calc(var(--sheet) + 11px);
+  }
+  .card-app[data-studio-open='true'] .greeting {
+    top: calc((100dvh - var(--sheet)) * 0.52);
+  }
+  .card-app[data-studio-open='true'] .greeting h1 {
+    font-size: clamp(3.3rem, 12vw, 5.75rem);
+  }
+  .card-app[data-studio-open='true'] .greeting-message {
+    margin-top: 14px;
+  }
+}
+@media (max-height: 470px) {
+  .greeting {
+    top: 44%;
+  }
+  .greeting h1 {
+    font-size: clamp(3.8rem, 10.5vw, 6.2rem);
+    line-height: 0.87;
+  }
+  .greeting h1 em {
+    display: inline;
+  }
+  .greeting-message {
+    margin-top: 13px;
+    max-width: 54ch;
+    font-size: 0.96rem;
+  }
+  .card-hud {
+    bottom: 11px;
+  }
+  .card-tools {
+    padding: 3px;
+  }
+  .tool-button,
+  .backdrop-controls button {
+    height: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photographs[data-transition] picture {
+    transition: none;
+    transform: none;
+  }
+}
